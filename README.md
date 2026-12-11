@@ -1,6 +1,10 @@
 
 # TITAN | Hotel Profitability Intelligence
 
+## Live Demo
+
+[Launch TITAN | Hotel Profitability Intelligence](https://titan-profitability-intelligence.streamlit.app/)
+
 **Financial Analytics · Hotel Controlling · Profitability Optimization**
 
 TITAN is an interactive hotel financial intelligence platform designed to help hotel executives understand financial performance, identify cost inefficiencies, monitor departmental profitability and simulate strategic business decisions.
